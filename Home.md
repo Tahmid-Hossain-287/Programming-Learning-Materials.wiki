@@ -1,0 +1,2 @@
+Welcome to the Programming-Learning-Materials wiki!
+Here lies all the important materials a beginner would pretty much need https://www.notion.so/4f0d76b4b6b54c88a4c99d665018bb66?v=a4f27ffcbe0a4776b796eed1eb1bb366.
